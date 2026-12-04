@@ -1,0 +1,6 @@
+{
+  "name": "GarageOS",
+  "description": "Two-wheeler workshop management Android application for Ravi Auto Center featuring customer, vehicle, service, billing, inventory, and reporting tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

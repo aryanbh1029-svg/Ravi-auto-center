@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">GarageOS</string>
+    <string name="workshop_name_default">Ravi Auto Center</string>
+    <string name="workshop_subtitle">Motorcycle &amp; Scooter Workshop Management</string>
+    <string name="workshop_footer_location">Gill Road, Ludhiana · Two-Wheeler Service</string>
+    <string name="workshop_footer_suite">Authorized Workshop Suite</string>
+    <string name="status_offline_ready">Offline Ready</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_vehicles">Vehicles</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_more">More</string>
+
+    <!-- Auth -->
+    <string name="auth_title">Authorized Access</string>
+    <string name="auth_subtitle">Select your workshop profile and enter 4-digit PIN</string>
+    <string name="auth_invalid_pin">Incorrect PIN. Please try again.</string>
+    <string name="auth_owner_role">Workshop Owner · Full access</string>
+    <string name="auth_staff_role">Assistant · Service &amp; Billing</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_monthly_revenue">Monthly revenue</string>
+    <string name="dashboard_today_revenue">Today\'s revenue</string>
+    <string name="dashboard_pending_payments">Pending payments</string>
+    <string name="dashboard_collect">Collect</string>
+    <string name="dashboard_quick_actions">Quick actions</string>
+    <string name="dashboard_new_service">New service</string>
+    <string name="dashboard_new_invoice">New invoice</string>
+    <string name="dashboard_add_customer">Add customer</string>
+    <string name="dashboard_add_vehicle">Add vehicle</string>
+    <string name="dashboard_low_stock_alerts">Low-stock alerts</string>
+    <string name="dashboard_recent_activity">Recent activity</string>
+    <string name="dashboard_global_search_hint">Search reg. no, customer, phone, invoice, part...</string>
+
+    <!-- Customers -->
+    <string name="customers_title">Customers</string>
+    <string name="customers_add">Add customer</string>
+    <string name="customers_edit">Edit customer</string>
+    <string name="customers_search_hint">Search name, phone, Hindi/Punjabi...</string>
+    <string name="customers_save">Save customer</string>
+
+    <!-- Vehicles -->
+    <string name="vehicles_title">Vehicles</string>
+    <string name="vehicles_add">Add vehicle</string>
+    <string name="vehicles_edit">Edit vehicle</string>
+    <string name="vehicles_details">Vehicle details</string>
+    <string name="vehicles_search_hint">Search reg. no (e.g. PB 10 HD 4821)</string>
+    <string name="vehicles_save">Save vehicle</string>
+
+    <!-- Services -->
+    <string name="services_title">Services</string>
+    <string name="services_create">Create service record</string>
+    <string name="services_edit">Edit service record</string>
+    <string name="services_save">Save service</string>
+
+    <!-- Billing -->
+    <string name="billing_title">Billing &amp; invoices</string>
+    <string name="billing_create_invoice">Create invoice</string>
+    <string name="billing_share_pdf">Share PDF</string>
+    <string name="billing_record_payment">Record payment</string>
+
+    <!-- Inventory -->
+    <string name="inventory_title">Inventory</string>
+    <string name="inventory_add_item">Add item</string>
+    <string name="inventory_search_hint">Search part name or category...</string>
+
+    <!-- Reports -->
+    <string name="reports_title">Reports</string>
+    <string name="reports_export">Export report</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Workshop &amp; Account</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_confirm">Confirm</string>
+</resources>
